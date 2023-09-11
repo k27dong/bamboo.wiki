@@ -1,1 +1,5 @@
-Welcome to the bamboo wiki!
+
+
+## What is Bamboo
+
+WIP
