@@ -1,2 +1,1 @@
-Author: Kevin Dong (k27dong)
-Licence: GPLv3
+Author: [k27dong](https://www.kefan.me/)
