@@ -19,23 +19,34 @@ WIP
 #### 1.克隆代码到本地，安装依赖。
 
 ```bash
-# Clone this repo
+# 克隆代码到本地
 git clone git@github.com:k27dong/bamboo.git
 
-# Install dependencies
+# 安装依赖
 cd bamboo && pnpm install
 ```
 
 #### 2. 创建配置文件
 
-创建一个名为`.env`的文件，内容如下（具体值请参考下一步）：
+将代码中准备好的`.env.example`文件重命名为`.env`。
 
-```env
+```bash
+# .env
+
+# Bot secrets
 TOKEN=
 CLIENT_ID=
+
+# Owner information
 DEV_GUILD=
 OWNER_ID=
+
+# IP address of your server
 REAL_IP=
+
+# Optional: support server & channel id
+SUPPORT_SERVER_ID=
+SUPPORT_CHANNEL_ID=
 ```
 
 #### 3. 注册一个新的机器人
