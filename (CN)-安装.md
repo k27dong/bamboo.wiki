@@ -48,21 +48,28 @@ SUPPORT_CHANNEL_ID=
 登录[Discord Developer Portal](https://discord.com/developers)，点击`New Application`，输入机器人名称，点击`Create`。
 
 <p align="center">
-  <img src="https://github.com/k27dong/bamboo/assets/46537987/61a5e5af-a618-40d4-873f-077eb426fece" width="85%" height="85%" alt="play_demo"/>
+  <img src="https://github.com/k27dong/bamboo/assets/46537987/61a5e5af-a618-40d4-873f-077eb426fece" width="85%" height="85%" alt="register_1"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/k27dong/bamboo/assets/46537987/92ed363e-a1d7-4c77-b1fc-8ff390fa4473" width="85%" height="85%" alt="play_demo"/>
+  <img src="https://github.com/k27dong/bamboo/assets/46537987/92ed363e-a1d7-4c77-b1fc-8ff390fa4473" width="85%" height="85%" alt="register_2"/>
 </p>
 
 #### 4. 填入`TOKEN`
 
 打开Bot页面，将`TOKEN`填入`.env`中。（这个`TOKEN`可以看作是整个机器人的密码，请不要泄露给任何人）
 
+<p align="center">
+  <img src="https://github.com/k27dong/bamboo/assets/46537987/155c1384-782f-44a1-bb60-9ab1d30fc9c9" width="85%" height="85%" alt="token"/>
+</p>
 
 #### 5. 填入`CLIENT_ID`
 
 打开OAuth2页面，将`CLIENT ID`填入`.env`中。
+
+<p align="center">
+  <img src="https://github.com/k27dong/bamboo/assets/46537987/73ad591c-13db-4e5e-ad07-27e020a0db96" width="85%" height="85%" alt="client_id"/>
+</p>
 
 #### 6. 填入`OWNER_ID`
 
@@ -79,6 +86,10 @@ SUPPORT_CHANNEL_ID=
 如果你只想在一个特定的服务器中使用Bamboo，可以直接把这个服务器的ID填入配置文件，这样一会部署命令时会快一点。这一步也需要开启开发者模式，
 
 右键你的服务器头像，复制你的服务器ID填入`.env`文件中的`DEV_GUILD`中。
+
+<p align="center">
+  <img src="https://github.com/k27dong/bamboo/assets/46537987/846ecc34-8f08-4064-a4e4-2efb2be044aa" width="45%" height="45%" alt="guild"/>
+</p>
 
 #### 8. 填入`REAL_IP`
 
@@ -105,6 +116,10 @@ REAL_IP=221.192.199.49
 到了这一步，`.env`文件已经准备好了，机器人也可以跑起来了，但是我们还需要把机器人添加到服务器中。这就需要我们在Portal中生成一个链接，这个链接可以用来把机器人添加到你的服务器中。
 
 前往OAuth2页面的URL Generator，勾选Scope中的`bot`和`application.commands`，将Bot Permissions设置为Administrator，然后点击下方的Copy就可以了。
+
+<p align="center">
+  <img src="https://github.com/k27dong/bamboo/assets/46537987/d21c9df0-0a8a-4875-bda2-5af3b3f5d83f" width="85%" height="85%" alt="url_gen"/>
+</p>
 
 打开这个链接就可以邀请机器人至服务器，注意因为机器人本身需要管理员权限，邀请这个机器人的用户也需要在相应的服务器中拥有管理员权限。
 
